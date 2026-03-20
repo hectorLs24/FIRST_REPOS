@@ -1,0 +1,10 @@
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\bin\Debug\practica30.exe.config
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\bin\Debug\practica30.exe
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\bin\Debug\practica30.pdb
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.csproj.AssemblyReference.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.Form1.resources
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.Properties.Resources.resources
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.csproj.GenerateResource.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.csproj.CoreCompileInputs.cache
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.exe
+C:\Users\hecto\OneDrive\Escritorio\Profe arcides\Practica 3 A Acceso a datos\practica30\practica30\obj\Debug\practica30.pdb

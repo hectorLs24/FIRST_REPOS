@@ -1,0 +1,10 @@
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\bin\x64\Debug\PELICULAS_BORJA.exe.config
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\bin\x64\Debug\PELICULAS_BORJA.exe
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\bin\x64\Debug\PELICULAS_BORJA.pdb
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.csproj.AssemblyReference.cache
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.Form1.resources
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.Properties.Resources.resources
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.csproj.GenerateResource.cache
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.csproj.CoreCompileInputs.cache
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.exe
+C:\Users\hecto\OneDrive\Escritorio\Practica3\PELICULAS_\PELICULAS_BORJA\obj\x64\Debug\PELICULAS_BORJA.pdb
